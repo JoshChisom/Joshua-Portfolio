@@ -10,17 +10,17 @@ I'm a detail oriented and results driven aspiring Data Analyst and Virtual Assis
 
 I enjoy working with data, identifying patterns, solving problems, building interactive dashboards, and organizing business operations through effective administrative support.
 
-### 🚀 About Me
+### About Me
 
-- 📊 Passionate about Data Analytics and Business Intelligence.
-- 🔍 Interested in data cleaning, analysis, visualization, and reporting.
-- 💻 Experienced in working with Excel and Google Sheets.
-- 📈 Building practical projects using SQL, Power BI, Tableau, and Excel.
-- 📋 Interested in providing Virtual Assistance and administrative support.
-- 🌱 Continuously learning and improving my technical and professional skills.
-- 🎯 Open to remote opportunities, freelance projects, collaborations, and career opportunities.
+- Passionate about Data Analytics and Business Intelligence.
+- Interested in data cleaning, analysis, visualization, and reporting.
+- Experienced in working with Excel and Google Sheets.
+- Building practical projects using SQL, Power BI, Tableau, and Excel.
+- Interested in providing Virtual Assistance and administrative support.
+- Continuously learning and improving my technical and professional skills.
+- Open to remote opportunities, freelance projects, collaborations, and career opportunities.
 
-### 🛠️ Technical Skills & Tools
+### Technical Skills & Tools
 
 **Data Analytics**
 - Microsoft Excel
@@ -43,27 +43,27 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 - Calendly
 - Acuity Scheduling
 
-### 📂 Featured Projects
+### Featured Projects
 
 **1. Fraud Detection Analysis**
 - Analyzing financial transactions to identify fraudulent activities.
   [Fraud Detection Dashboard] (https://github.com/JoshChisom/Fraud-Detection-Analysis)
 
-### 📚 Currently Learning
+### Currently Learning
 - Advanced SQL
 - Data Visualization
 - Business Intelligence
 - Data Analytics and Reporting
 - Workflow Automation
 
-### 🤝 Let's Connect
+### Let's Connect
 
 I'm always interested in connecting with professionals, learning from experienced analysts, collaborating on projects, and exploring new opportunities.
 
-- 💼 LinkedIn: [Add your LinkedIn URL]
-- 📧 Email: [Add your professional email]
-- 🌐 Fiverr: [Add your Fiverr profile URL]
+- LinkedIn: [Add your LinkedIn URL]
+- Email: [Add your professional email]
+- Fiverr: [Add your Fiverr profile URL]
 
 **"Turning data into insights, and insights into better decisions."**
 
-Thank you for visiting my profile! ⭐
+Thank you for visiting my profile! 
