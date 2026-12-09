@@ -51,9 +51,7 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 
 ### Currently Learning
 - Advanced SQL
-- Data Visualization
-- Business Intelligence
-- Data Analytics and Reporting
+- Python
 - Workflow Automation
 
 ### Let's Connect
