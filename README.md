@@ -47,7 +47,7 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 
 **1. Fraud Detection Analysis**
 - Analyzing financial transactions to identify fraudulent activities.
-  [Fraud Detection Dashboard](....)
+  [Fraud Detection Dashboard] (https://github.com/JoshChisom/Fraud-Detection-Analysis)
 
 ### 📚 Currently Learning
 - Advanced SQL
