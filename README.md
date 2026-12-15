@@ -51,6 +51,9 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 **2. Sales Performance Analysis**
   [Sales Performance Dashboard](https://github.com/JoshChisom/Sales-Performance-Analysis)
 
+**3. Breast Cancer Analysis**
+  [Breast Cancer Dashboard](https://github.com/JoshChisom/Breast-Cancer-Analytics-Dashboard)
+
 ### Currently Learning
 - Advanced SQL
 - Python
