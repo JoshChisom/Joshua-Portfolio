@@ -54,6 +54,9 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 **3. Breast Cancer Analysis**
   [Breast Cancer Dashboard](https://github.com/JoshChisom/Breast-Cancer-Analytics-Dashboard)
 
+**4. Hotel Guest Experience and Customer Satisfaction Analysis**
+  [Hotel Guest Experience and Satisfaction Dashboard](https://github.com/JoshChisom/MZC-Hotel-Guest-Experience-Satisfaction-Analysis)
+
 ### Currently Learning
 - Advanced SQL
 - Python
