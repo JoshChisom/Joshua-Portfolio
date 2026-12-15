@@ -46,7 +46,7 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 ### Featured Projects
 
 **1. Fraud Detection Analysis**
-  [Fraud Detection Dashboard] (https://github.com/JoshChisom/Fraud-Detection-Analysis)
+  [Fraud Detection Dashboard](https://github.com/JoshChisom/Fraud-Detection-Analysis)
 
 **2. Sales Performance Analysis**
   [Sales Performance Dashboard](https://github.com/JoshChisom/Sales-Performance-Analysis)
