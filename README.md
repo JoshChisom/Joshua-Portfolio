@@ -57,6 +57,9 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 **4. Hotel Guest Experience and Customer Satisfaction Analysis**
   [Hotel Guest Experience and Satisfaction Dashboard](https://github.com/JoshChisom/MZC-Hotel-Guest-Experience-Satisfaction-Analysis)
 
+**5. AD Sales Performance Analysis**
+  [AD Sales Dashboard](https://github.com/JoshChisom/AD-Sales-Performance-Analysis)
+
 ### Currently Learning
 - Advanced SQL
 - Python
