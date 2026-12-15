@@ -60,6 +60,9 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 **5. AD Sales Performance Analysis**
   [AD Sales Dashboard](https://github.com/JoshChisom/AD-Sales-Performance-Analysis)
 
+**6. Emerald Properties Lead Conversion Analysis
+  (Emerald Properties Lead Conversion Dashboard)[https://github.com/JoshChisom/Emerald-Properties-Conversion-Rate-Analysis]
+
 ### Currently Learning
 - Advanced SQL
 - Python
