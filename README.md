@@ -76,9 +76,8 @@ I enjoy working with data, identifying patterns, solving problems, building inte
 
 I'm always interested in connecting with professionals, learning from experienced analysts, collaborating on projects, and exploring new opportunities.
 
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
-- Fiverr: [Add your Fiverr profile URL]
+- LinkedIn: [www.linkedin.com/in/onyekwerejoshua]
+- Email: [onyekwerejoshua21@gmail.com]
 
 **"Turning data into insights, and insights into better decisions."**
 
